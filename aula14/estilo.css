@@ -1,0 +1,479 @@
+
+/* ===== FONTE SORA ===== */
+@font-face {
+  font-family: 'Sora';
+  src: url("fontes/sora-300.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sora';
+  src: url("fontes/sora-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sora';
+  src: url("fontes/sora-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sora';
+  src: url("fontes/sora-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===== BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Sora', sans-serif;
+  background-color: #fff8ef;
+  color: #4a3023;
+}
+
+img {
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+i {
+  color: #fff;
+}
+
+/* Contorno para navegação pelo teclado */
+a:focus-visible {
+  outline: 3px solid #c59650;
+  outline-offset: 3px;
+}
+
+.conteiner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+
+/* ===== CABEÇALHO ===== */
+.fundo-inicio {
+  position: relative;
+}
+
+.fundo-inicio::before {
+  content: '';
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+
+  background-image:
+    linear-gradient(to bottom, rgba(114, 92, 80, 0.596), rgba(63, 44, 35, 0.39)),
+    url("imagem/spa.jpg");
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.95;
+}
+
+header {
+  width: 100%;
+}
+
+.cabecalho-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cabecalho-icones {
+  display: flex;
+  gap: 14px;
+}
+
+.cabecalho-icones a:hover i {
+  animation: sobe-e-desce 0.5s infinite alternate;
+  color: #c59650;
+}
+
+@keyframes sobe-e-desce {
+  from {
+    transform: translateY(0) scale(1);
+  }
+
+  to {
+    transform: translateY(-5px) scale(1.1);
+  }
+}
+
+.cabecalho-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.cabecalho-logo img {
+  max-width: 190px;
+}
+
+.cabecalho-botao {
+  border: 1px solid #d6ad70;
+  padding: 10px 24px;
+  border-radius: 25px;
+  color: #fff;
+  background-color: transparent;
+  transition: 0.4s;
+}
+
+.cabecalho-botao:hover {
+  border: 1px solid #d69e49;
+  background-color: #e7ac54;
+  color: #0e0d0d;
+}
+
+/* ===== HERO (FRASE PRINCIPAL) ===== */
+.destaque {
+  color: #fae3c5;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+
+.destaque h1 {
+  text-align: center;
+  line-height: 150%;
+  max-width: 940px;
+  font-size: 46px;
+}
+
+.destaque p {
+  text-align: center;
+  margin: 14px 0;
+}
+
+.botao-contato {
+  padding: 14px 28px;
+  color: #301d12;
+  background-color: #ebb55e;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 14px 0;
+  border-radius: 30px;
+  transition: 0.4s;
+}
+
+.botao-contato:hover {
+  animation: pulsa 0.8s alternate infinite;
+  background-color: rgba(241, 177, 74, 0.855)
+}
+
+@keyframes pulsa {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.07);
+  }
+}
+
+/* ===== SOBRE ===== */
+.sobre {
+  background-color: #d8c3af;
+  color: #270f04;
+  overflow: hidden;
+}
+
+.sobre-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 55px 14px 65px 14px;
+}
+
+.sobre-conteudo img {
+  max-width: 570px;
+}
+
+.sobre-conteudo div {
+  flex: 1;
+}
+
+.sobre-descricao h2 {
+  font-size: 38px;
+  margin-bottom: 24px;
+}
+
+.sobre-descricao p {
+  margin-bottom: 14px;
+  line-height: 150%;
+}
+
+/* ===== SERVIÇOS ===== */
+.servicos {
+  background-color: #f5ebdd;
+  color: #361809;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 54px 14px;
+}
+
+.servicos-conteudo h2 {
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.servicos-conteudo p {
+  line-height: 150%;
+  margin-bottom: 14px;
+  text-align: center;
+  max-width: 780px;
+}
+
+.cortes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 0 44px 34px 44px;
+}
+
+.corte {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 17px -4px rgba(74, 48, 35, 0.25);
+  overflow: hidden;
+}
+
+.corte img {
+  width: 100%;
+  max-width: 354px;
+  transition: transform 0.3s;
+}
+
+.corte img:hover {
+  transform: scale(1.08);
+  z-index: 1;
+}
+
+.corte-info {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 14px;
+  background-color: #fff;
+  z-index: 2;
+  color: #4a3023;
+}
+
+.corte-preco {
+  color: #fff;
+  background-color: #d69e34;
+  padding: 6px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+/* ===== TÍTULO LOCALIZAÇÃO ===== */
+.servicos h2 {
+  color: #4a3023;
+}
+
+/* ===== MAPA ===== */
+iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 54px 0;
+  gap: 24px;
+  color: #fff8ef;
+  background-color: #4A3023;
+}
+
+.rodape-icones {
+  display: flex;
+  gap: 14px;
+}
+
+.rodape-icones a:hover i {
+  color: #a87943;
+  transition: 0.3s;
+}
+
+.rodape img {
+  max-width: 180px;
+}
+
+.rodape p {
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ===== BOTÃO FIXO DO WHATSAPP ===== */
+.botao-whatsapp {
+  position: fixed;
+  bottom: 14px;
+  right: 24px;
+  z-index: 99;
+}
+
+.botao-whatsapp img {
+  max-width: 74px;
+  transition: transform 0.4s;
+}
+
+.botao-whatsapp img:hover {
+  transform: scale(1.1);
+}
+
+.botao-whatsapp .dica-texto {
+  visibility: hidden;
+  position: absolute;
+  width: 140px;
+  top: 8px;
+  left: -154px;
+  padding: 8px;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #4a3023;
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.botao-whatsapp:hover .dica-texto,
+.botao-whatsapp:focus-visible .dica-texto {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+
+/* Tablets e celulares */
+@media screen and (max-width: 768px) {
+
+  .cabecalho-conteudo {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cabecalho-conteudo i {
+    margin-top: 16px;
+    font-size: 34px;
+  }
+
+  .cabecalho-logo img {
+    width: 160px;
+    margin-top: 46px;
+  }
+
+  .cabecalho-botao {
+    display: none;
+  }
+
+  .destaque {
+    min-height: 60vh;
+  }
+
+  .destaque h1 {
+    font-size: 34px;
+    padding: 0 14px;
+    width: 100%;
+  }
+
+  .destaque p {
+    font-size: 14px;
+  }
+
+  .sobre-conteudo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cortes {
+    flex-direction: column;
+    padding: 0 14px 34px 14px;
+    width: 100%;
+  }
+
+  .corte {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .corte img {
+    max-width: 100%;
+  }
+
+  .botao-whatsapp img {
+    max-width: 64px;
+  }
+}
+
+/* Celulares */
+@media screen and (max-width: 480px) {
+
+  .destaque h1 {
+    font-size: 24px;
+  }
+
+  .sobre-descricao h2 {
+    font-size: 30px;
+  }
+
+  .servicos-conteudo h2 {
+    font-size: 30px;
+  }
+
+  .corte-info {
+    font-size: 13px;
+  }
+
+  .rodape p {
+    font-size: 11px;
+    padding: 0 10px;
+  }
+}
